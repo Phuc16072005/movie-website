@@ -11,7 +11,8 @@ function Header() {
         alignItems: "center",
       }}
     >
-      <h2 style={{ color: "white", margin: 0 }}>🎬 Movie App</h2>
+      <h2 style={{ color: "white", margin: 0 }}>🎬 My Movie Website</h2>
+
       <nav>
         <Link
           to="/"
